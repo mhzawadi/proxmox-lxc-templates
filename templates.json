@@ -61,7 +61,7 @@
   ],
   "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v2.4.1-1-cachet/mhzawadi-debian-13-cachet_2.4.1-1_amd64.tar.zst",
   "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v2.4.1-1-cachet",
-  "sha512": "2cd2a9caa931e730bb0d52ef8d79ef6627b0f0f006f03c3b862d32583e565849623eb94f831143dfeac233eca9b5b826bd20eb34e01632be8b96bfd4f7311c2c",
+  "sha512": "983cb77aecb19859f9b8c42016d2f024cf61aaa093bfe98a62ed8f8cd4fa4eed9520400bdd0c3daed331c452b8c708232f3a192d37b100271fe5d48258549e92",
   "release_date": "2026-06-06T12:03:50Z"
 }
 ,
@@ -125,7 +125,11 @@
       "question": "How do I access Jellyfin remotely?",
       "answer": "Set up a reverse proxy (e.g., nginx) with SSL,\nor use Jellyfin's built-in HTTPS on port 8920.\n"
     }
-  ]
+  ],
+  "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v12.4-1-jellyfin/mhzawadi-debian-13-jellyfin_12.4-1_amd64.tar.zst",
+  "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v12.4-1-jellyfin",
+  "sha512": "32b03cb37d7adc4198908d9c0e1980e8ef4cf227c9d799ee4a58fa296d3480752a8ebda2fd332f5ff37bb6b7dbb90b577a8ce7d9cdabb4c116dc1f4496a23883",
+  "release_date": "2026-12-15T20:40:35Z"
 }
 ,
 {
@@ -168,7 +172,11 @@
       "question": "Where is my data?",
       "answer": "All the user data is stored in `/var/lib/nextcloud`\n"
     }
-  ]
+  ],
+  "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v35.0.4-1-nextcloud/mhzawadi-debian-13-nextcloud_35.0.4-1_amd64.tar.zst",
+  "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v35.0.4-1-nextcloud",
+  "sha512": "e4ca65a72d9a8d11fa45f585ed1621485ec1150ecbe4fd5352b919f02dc12e1ac70fc21f0f8575b28e91d87ab80ff1e5183f1f7697bee0a490abc43da21f9732",
+  "release_date": "2026-12-15T20:41:04Z"
 }
 ,
 {
@@ -230,7 +238,11 @@
       "question": "How do I check for configuration errors?",
       "answer": "Run: nginx -t\nThis validates the configuration before reloading.\n"
     }
-  ]
+  ],
+  "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v1.30.9-1-nginx/mhzawadi-debian-13-nginx_1.30.9-1_amd64.tar.zst",
+  "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v1.30.9-1-nginx",
+  "sha512": "86f3a1cc2df2d56e50628861c5c1198ac325b2cb4e266a4f4190731dee2d1465c150b8eec4c08e9757e2e13db5dfdf90fea116c6223fe33768a49e1aca161dbe",
+  "release_date": "2026-12-15T20:41:11Z"
 }
 ,
 {
@@ -298,7 +310,11 @@
       "question": "How do I disable new user registration?",
       "answer": "Add to /etc/vaultwarden/vaultwarden.env:\n  SIGNUPS_ALLOWED=false\nRestart: systemctl restart vaultwarden\n"
     }
-  ]
+  ],
+  "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v1.133.1-6-pulsar-edit/mhzawadi-debian-13-pulsar-edit_1.133.1-6_amd64.tar.zst",
+  "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v1.133.1-6-pulsar-edit",
+  "sha512": "7b0cce779e8340e92f29d78792ad11052b64b396fc6b26c388db32ff2cdda8242040e77ecb0de658ad437a1ed748a2f9998eb9aebe4855215aa3aa856fd53c3a",
+  "release_date": "2026-12-15T20:41:33Z"
 }
 ,
 {
@@ -370,6 +386,10 @@
       "question": "How do I disable new user registration?",
       "answer": "Add to /etc/vaultwarden/vaultwarden.env:\n  SIGNUPS_ALLOWED=false\nRestart: systemctl restart vaultwarden\n"
     }
-  ]
+  ],
+  "download_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/download/v1.37.5-1-vaultwarden/mhzawadi-debian-13-vaultwarden_1.37.5-1_amd64.tar.zst",
+  "release_url": "https://github.com/mhzawadi/proxmox-lxc-templates/releases/tag/v1.37.5-1-vaultwarden",
+  "sha512": "9046e5050084db4d3af0de4bd76928cead8f7aaefcc66dd38f8c868681f3281061f834bb3509a36f3c90e7bf6acd964d90cac704d93db1c79775ed8c126b4588",
+  "release_date": "2026-12-15T20:41:41Z"
 }
 ]
