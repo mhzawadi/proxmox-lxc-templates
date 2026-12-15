@@ -61,7 +61,7 @@ jobs:
           sudo apt-get install -y \
             debootstrap \
             zstd \
-            qemu-user-static
+            qemu-user-binfmt
 
       - name: Install yq
         uses: mikefarah/yq@v4
